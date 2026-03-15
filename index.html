@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABUHAFS-DEV | خبير أمن سيبراني & مطور تطبيقات</title>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- ملف التنسيق -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <span class="brand-text">&lt;ABUHAFS-DEV/&gt;</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">من أنا</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">المهارات</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            التخصصات
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#cybersecurity">🔐 الأمن السيبراني</a></li>
+                            <li><a class="dropdown-item" href="#pentesting">🕵️ اختبار الاختراق</a></li>
+                            <li><a class="dropdown-item" href="#forensics">🔍 التحليل الجنائي</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#mobile-apps">📱 تطبيقات الجوال</a></li>
+                            <li><a class="dropdown-item" href="#web-apps">💻 تطبيقات الويب</a></li>
+                            <li><a class="dropdown-item" href="#desktop-apps">🖥️ تطبيقات سطح المكتب</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">اتصل بي</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="theme-toggle-btn" id="themeToggle" aria-label="تغيير الثيم">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- القسم الرئيسي -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row min-vh-100 align-items-center">
+                <div class="col-lg-8" data-aos="fade-up">
+                    <p class="hero-greeting">مرحباً، أنا</p>
+                    <h1 class="hero-title">
+                        <span class="highlight">ABUHAFS-DEV</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        <span class="typed-text"></span>
+                    </h2>
+                    <div class="hero-description">
+                        <p>خبير أمن سيبراني | مطور تطبيقات | باحث في الثغرات الأمنية</p>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">ثغرة مكتشفة</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">20+</span>
+                            <span class="stat-label">مشروع مكتمل</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">سنوات خبرة</span>
+                        </div>
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">تواصل معي <i class="fas fa-paper-plane"></i></a>
+                        <a href="#cybersecurity" class="btn btn-outline">اكتشف خدماتي <i class="fas fa-shield-halved"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-left">
+                    <div class="hero-image">
+                        <div class="developer-card">
+                            <i class="fas fa-shield-halved"></i>
+                            <div class="tech-icons">
+                                <i class="fas fa-bug"></i>
+                                <i class="fas fa-code"></i>
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- قسم من أنا -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">نبذة عني</span>
+                <h2 class="section-title">من هو <span class="highlight">ABUHAFS-DEV</span>؟</h2>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-5" data-aos="fade-left">
+                    <div class="about-image">
+                        <div class="image-wrapper">
+                            <i class="fas fa-user-secret"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-right">
+                    <div class="about-content">
+                        <h3>خبير أمن سيبراني & مطور تطبيقات</h3>
+                        <p class="about-text">
+                            أنا ABUHAFS-DEV، خبير في أمن المعلومات وتطوير التطبيقات منذ 5 سنوات. 
+                            أعمل على تأمين التطبيقات والأنظمة واكتشاف الثغرات الأمنية، بالإضافة إلى تطوير حلول تقنية مبتكرة.
+                            أؤمن بأن الأمن السيبراني والبرمجة وجهان لعملة واحدة في عالم التكنولوجيا.
+                        </p>
+                        <div class="about-features">
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>اختبار اختراق للتطبيقات والأنظمة</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>باحث في برامج مكافآت الثغرات (Bug Bounty)</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>تحليل جنائي رقمي والتحقيق في الحوادث</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>تطوير تطبيقات آمنة للمنصات المتعددة</span>
+                            </div>
+                        </div>
+                        <div class="about-buttons">
+                            <a href="#" class="btn btn-primary" download>
+                                <i class="fas fa-download"></i> تحميل السيرة الذاتية
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الأمن السيبراني -->
+    <section id="cybersecurity" class="cyber-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">🔐 الأمن السيبراني</span>
+                <h2 class="section-title">خبراتي في <span class="highlight">الأمن المعلوماتي</span></h2>
+            </div>
+            <div class="cyber-grid">
+                <div class="cyber-card" data-aos="flip-right">
+                    <div class="cyber-icon">
+                        <i class="fas fa-bug"></i>
+                    </div>
+                    <h3>اختبار الاختراق</h3>
+                    <p>خبرة في اختبار اختراق التطبيقات والأنظمة وتحديد الثغرات الأمنية</p>
+                    <div class="cyber-tools">
+                        <span>Metasploit</span>
+                        <span>Burp Suite</span>
+                        <span>Nmap</span>
+                    </div>
+                </div>
+                <div class="cyber-card" data-aos="flip-right" data-aos-delay="100">
+                    <div class="cyber-icon">
+                        <i class="fas fa-shield-halved"></i>
+                    </div>
+                    <h3>البق هانتر</h3>
+                    <p>باحث معتمد في برامج مكافآت الثغرات (Bug Bounty) على منصات متعددة</p>
+                    <div class="cyber-tools">
+                        <span>HackerOne</span>
+                        <span>Bugcrowd</span>
+                        <span>Intigriti</span>
+                    </div>
+                </div>
+                <div class="cyber-card" data-aos="flip-right" data-aos-delay="200">
+                    <div class="cyber-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h3>التحليل الجنائي</h3>
+                    <p>تحليل الأدلة الرقمية والتحقيق في الحوادث السيبرانية</p>
+                    <div class="cyber-tools">
+                        <span>Autopsy</span>
+                        <span>Wireshark</span>
+                        <span>FTK Imager</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم اختبار الاختراق -->
+    <section id="pentesting" class="pentest-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">🕵️ اختبار الاختراق</span>
+                <h2 class="section-title">مشاريع <span class="highlight">اختراق أخلاقي</span></h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card pentest-card" data-aos="fade-up">
+                    <span class="project-badge critical">حرج</span>
+                    <div class="project-image">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>ثغرة حقن SQL</h3>
+                    <p>اكتشاف ثغرة حقن SQL في نظام مصرفي كبير</p>
+                    <div class="tech-stack">
+                        <span>SQLi</span>
+                        <span>Penetration Testing</span>
+                        <span>Bug Bounty</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fas fa-certificate"></i> شهادة تقدير</a>
+                        <a href="#"><i class="fas fa-file-alt"></i> تقرير فني</a>
+                    </div>
+                </div>
+                <div class="project-card pentest-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>اختراق شبكة لاسلكية</h3>
+                    <p>تقييم أمني للشبكات اللاسلكية لشركة اتصالات</p>
+                    <div class="tech-stack">
+                        <span>WiFi Hacking</span>
+                        <span>WPA2</span>
+                        <span>Aircrack-ng</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fas fa-certificate"></i> شهادة تقدير</a>
+                        <a href="#"><i class="fas fa-file-alt"></i> تقرير فني</a>
+                    </div>
+                </div>
+                <div class="project-card pentest-card" data-aos="fade-up" data-aos-delay="200">
+                    <span class="project-badge cve">CVE-2024</span>
+                    <div class="project-image">
+                        <i class="fas fa-code-branch"></i>
+                    </div>
+                    <h3>ثغرة XSS في منصة شهيرة</h3>
+                    <p>اكتشاف ثغرة برمجة عبر المواقع في منصة تعليمية</p>
+                    <div class="tech-stack">
+                        <span>XSS</span>
+                        <span>CSRF</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fas fa-certificate"></i> شهادة تقدير</a>
+                        <a href="#"><i class="fas fa-file-alt"></i> تقرير فني</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التحليل الجنائي -->
+    <section id="forensics" class="forensics-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">🔍 التحليل الجنائي الرقمي</span>
+                <h2 class="section-title">قضايا <span class="highlight">التحقيق الرقمي</span></h2>
+            </div>
+            <div class="forensics-grid">
+                <div class="forensics-case" data-aos="fade-left">
+                    <div class="case-number">01</div>
+                    <h3>تحقيق في اختراق بنكي</h3>
+                    <p>تحليل الأدلة الرقمية واستعادة البيانات المحذوفة في قضية احتيال بنكي</p>
+                    <ul class="case-details">
+                        <li><i class="fas fa-check"></i> استعادة 5,000 ملف محذوف</li>
+                        <li><i class="fas fa-check"></i> تحديد مصدر الاختراق</li>
+                        <li><i class="fas fa-check"></i> تقديم تقرير فني للمحكمة</li>
+                    </ul>
+                </div>
+                <div class="forensics-case" data-aos="fade-left" data-aos-delay="100">
+                    <div class="case-number">02</div>
+                    <h3>تحليل هجوم فدية</h3>
+                    <p>تحقيق في هجوم برمجية فدية على مستشفى واستعادة الملفات</p>
+                    <ul class="case-details">
+                        <li><i class="fas fa-check"></i> تحليل سلسلة الهجوم</li>
+                        <li><i class="fas fa-check"></i> استعادة 80% من البيانات</li>
+                        <li><i class="fas fa-check"></i> تحديد نقطة الاختراق</li>
+                    </ul>
+                </div>
+                <div class="forensics-case" data-aos="fade-left" data-aos-delay="200">
+                    <div class="case-number">03</div>
+                    <h3>تحقيق في سرقة هوية</h3>
+                    <p>تحليل الأدلة الرقمية في قضية انتحال شخصية وسرقة بيانات</p>
+                    <ul class="case-details">
+                        <li><i class="fas fa-check"></i> تحليل البصمة الرقمية</li>
+                        <li><i class="fas fa-check"></i> تتبع مصدر الهجوم</li>
+                        <li><i class="fas fa-check"></i> توثيق الأدلة للمحكمة</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المهارات -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">مهاراتي</span>
+                <h2 class="section-title">الخبرات <span class="highlight">والتقنيات</span></h2>
+            </div>
+            <div class="skills-grid">
+                <!-- مهارات الأمن السيبراني -->
+                <div class="skill-category" data-aos="fade-up">
+                    <div class="category-header">
+                        <i class="fas fa-shield-halved"></i>
+                        <h3>🔐 الأمن السيبراني</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>اختبار الاختراق</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>تحليل الثغرات</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>التحليل الجنائي</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مهارات أدوات الاختراق -->
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                    <div class="category-header">
+                        <i class="fas fa-bug"></i>
+                        <h3>🕷️ أدوات الاختراق</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Metasploit</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Burp Suite</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Nmap/Wireshark</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مهارات تطوير الجوال -->
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                    <div class="category-header">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>📱 تطبيقات الجوال</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Flutter</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>React Native</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Kotlin</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مهارات تطوير الويب -->
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+                    <div class="category-header">
+                        <i class="fas fa-globe"></i>
+                        <h3>💻 تطبيقات الويب</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>React.js</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Node.js</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Vue.js</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مهارات تطوير سطح المكتب -->
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="400">
+                    <div class="category-header">
+                        <i class="fas fa-desktop"></i>
+                        <h3>🖥️ تطبيقات سطح المكتب</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Electron</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Python</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>C#</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم تطبيقات الجوال -->
+    <section id="mobile-apps" class="projects-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">📱 تطبيقات الجوال</span>
+                <h2 class="section-title">مشاريع <span class="highlight">Mobile</span></h2>
+            </div>
+            <div class="projects-grid">
+                <!-- مشروع جوال 1 -->
+                <div class="project-card" data-aos="flip-right">
+                    <span class="project-badge">جديد</span>
+                    <div class="project-image">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>تطبيق متجر إلكتروني</h3>
+                    <p>تطبيق تسوق متكامل مع دفع إلكتروني وإشعارات</p>
+                    <div class="tech-stack">
+                        <span>Flutter</span>
+                        <span>Firebase</span>
+                        <span>Stripe</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i> الكود</a>
+                        <a href="#"><i class="fas fa-download"></i> تجريبي</a>
+                    </div>
+                </div>
+
+                <!-- مشروع جوال 2 -->
+                <div class="project-card" data-aos="flip-right" data-aos-delay="100">
+                    <div class="project-image">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>تطبيق خرائط ومطاعم</h3>
+                    <p>تطبيق لاكتشاف المطاعم مع خرائط تفاعلية وتقييمات</p>
+                    <div class="tech-stack">
+                        <span>React Native</span>
+                        <span>Google Maps</span>
+                        <span>Node.js</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i> الكود</a>
+                        <a href="#"><i class="fas fa-download"></i> تجريبي</a>
+                    </div>
+                </div>
+
+                <!-- مشروع جوال 3 -->
+                <div class="project-card" data-aos="flip-right" data-aos-delay="200">
+                    <div class="project-image">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>تطبيق رياضي</h3>
+                    <p>تطبيق لمتابعة التمارين الرياضية والحميات</p>
+                    <div class="tech-stack">
+                        <span>Kotlin</span>
+                        <span>SQLite</span>
+                        <span>MPAndroidChart</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i> الكود</a>
+                        <a href="#"><i class="fas fa-download"></i> تجريبي</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم تطبيقات الويب -->
+    <section id="web-apps" class="projects-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">💻 تطبيقات الويب</span>
+                <h2 class="section-title">مشاريع <span class="highlight">Web</span></h2>
+            </div>
+            <div class="projects-grid">
+                <!-- مشروع ويب 1 -->
+                <div class="project-card" data-aos="zoom-in">
+                    <div class="project-image">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>لوحة تحكم تحليلات</h3>
+                    <p>لوحة تحكم متقدمة لعرض البيانات والإحصائيات</p>
+                    <div class="tech-stack">
+                        <span>React</span>
+                        <span>Chart.js</span>
+                        <span>Redux</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i> الكود</a>
+                        <a href="#"><i class="fas fa-external-link-alt"></i> معاينة</a>
+                    </div>
+                </div>
+
+                <!-- مشروع ويب 2 -->
+                <div class="project-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="project-image">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>منصة اجتماعية</h3>
+                    <p>منصة تواصل اجتماعي لمشاركة الفيديوهات</p>
+                    <div class="tech-stack">
+                        <span>Vue.js</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i> الكود</a>
+                        <a href="#"><i class="fas fa-external-link-alt"></i> معاينة</a>
+                    </div>
+                </div>
+
+                <!-- مشروع ويب 3 -->
+                <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="project-image">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>مساعد ذكي</h3>
+                    <p>تطبيق ويب للمساعدة في كتابة المحتوى باستخدام AI</p>
+                    <div class="tech-stack">
+                        <span>Next.js</span>
+                        <span>OpenAI</span>
+                        <span>Tailwind</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i> الكود</a>
+                        <a href="#"><i class="fas fa-external-link-alt"></i> معاينة</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم تطبيقات سطح المكتب -->
+    <section id="desktop-apps" class="projects-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">🖥️ تطبيقات سطح المكتب</span>
+                <h2 class="section-title">مشاريع <span class="highlight">Desktop</span></h2>
+            </div>
+            <div class="projects-grid">
+                <!-- مشروع سطح مكتب 1 -->
+                <div class="project-card" data-aos="fade-up">
+                    <div class="project-image">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <h3>محرر PDF</h3>
+                    <p>برنامج لتحرير ودمج وتقسيم ملفات PDF</p>
+                    <div class="tech-stack">
+                        <span>Electron</span>
+                        <span>React</span>
+                        <span>PDF.js</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i> الكود</a>
+                        <a href="#"><i class="fas fa-download"></i> تحميل</a>
+                    </div>
+                </div>
+
+                <!-- مشروع سطح مكتب 2 -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>مشغل موسيقى</h3>
+                    <p>مشغل موسيقى متطور مع دعم قوائم التشغيل</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>PyQt5</span>
+                        <span>SQLite</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i> الكود</a>
+                        <a href="#"><i class="fas fa-download"></i> تحميل</a>
+                    </div>
+                </div>
+
+                <!-- مشروع سطح مكتب 3 -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>مدير قواعد بيانات</h3>
+                    <p>أداة لإدارة قواعد البيانات بواجهة رسومية</p>
+                    <div class="tech-stack">
+                        <span>C#</span>
+                        <span>.NET</span>
+                        <span>SQL Server</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#"><i class="fab fa-github"></i> الكود</a>
+                        <a href="#"><i class="fas fa-download"></i> تحميل</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التواصل -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">📞 تواصل معي</span>
+                <h2 class="section-title">هل لديك فكرة <span class="highlight">مشروع</span> أو استشارة أمنية؟</h2>
+            </div>
+            <div class="row">
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <h3>البريد الإلكتروني</h3>
+                            <p>contact@abuhafs-dev.com</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <h3>GitHub</h3>
+                            <p>github.com/abuhafs-dev</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <h3>LinkedIn</h3>
+                            <p>linkedin.com/in/abuhafs-dev</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-twitter"></i>
+                            <h3>Twitter</h3>
+                            <p>@abuhafs_dev</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-hackerone"></i>
+                            <h3>HackerOne</h3>
+                            <p>hackerone.com/abuhafs-dev</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-bug"></i>
+                            <h3>Bugcrowd</h3>
+                            <p>bugcrowd.com/abuhafs-dev</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-right">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="الاسم الكامل" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="البريد الإلكتروني" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="الموضوع">
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="5" placeholder="رسالتك..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">
+                            إرسال الرسالة <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 ABUHAFS-DEV. جميع الحقوق محفوظة</p>
+                <div class="social-links">
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="HackerOne"><i class="fab fa-hackerone"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- زر تغيير الثيم العائم -->
+    <button class="floating-theme-toggle" id="floatingThemeToggle" aria-label="تغيير الثيم">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- شاشة التحميل -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <i class="fas fa-shield-halved fa-spin"></i>
+            <h3>ABUHAFS-DEV</h3>
+            <p>خبير أمن سيبراني | مطور تطبيقات</p>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- السكربتات -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="script.js"></script>
+</body>
+</html>
